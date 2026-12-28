@@ -1,0 +1,8 @@
+.env
+logs/
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+venv/
+eval_result.txt

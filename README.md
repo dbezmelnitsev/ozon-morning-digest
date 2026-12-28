@@ -15,7 +15,7 @@
 Нужен Python 3.10+. На Windows можно без консоли: `1_setup.bat` ставит все и открывает `.env`, `2_chat_id.bat` показывает chat_id, `3_send_digest.bat` отправляет сводку, `4_eval_llm.bat` прогоняет модель на сценариях.
 
 ```bash
-git clone <ссылка на репозиторий> && cd ozon-morning-digest
+git clone https://github.com/dbezmelnitsev/ozon-morning-digest.git && cd ozon-morning-digest
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 cp .env.example .env                                   # Windows: copy .env.example .env
